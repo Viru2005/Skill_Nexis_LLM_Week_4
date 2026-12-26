@@ -1,0 +1,192 @@
+[
+  [
+    "direct",
+    "What does supervised learning use?",
+    [
+      "labeled examples"
+    ],
+    [
+      "01_machine_learning.txt:1"
+    ]
+  ],
+  [
+    "direct",
+    "What does regression predict?",
+    [
+      "continuous numerical values"
+    ],
+    [
+      "01_machine_learning.txt:1"
+    ]
+  ],
+  [
+    "direct",
+    "What is clustering?",
+    [
+      "groups similar observations"
+    ],
+    [
+      "01_machine_learning.txt:2"
+    ]
+  ],
+  [
+    "direct",
+    "What is overfitting?",
+    [
+      "training noise"
+    ],
+    [
+      "01_machine_learning.txt:4"
+    ]
+  ],
+  [
+    "direct",
+    "What is precision?",
+    [
+      "predicted positives"
+    ],
+    [
+      "01_machine_learning.txt:5"
+    ]
+  ],
+  [
+    "direct",
+    "What does backpropagation compute?",
+    [
+      "gradients"
+    ],
+    [
+      "02_neural_networks.txt:2"
+    ]
+  ],
+  [
+    "direct",
+    "What does ReLU return for negative inputs?",
+    [
+      "zero"
+    ],
+    [
+      "02_neural_networks.txt:3"
+    ]
+  ],
+  [
+    "direct",
+    "What does pooling reduce?",
+    [
+      "spatial dimensions"
+    ],
+    [
+      "02_neural_networks.txt:4"
+    ]
+  ],
+  [
+    "direct",
+    "What is chunking?",
+    [
+      "smaller passages"
+    ],
+    [
+      "03_retrieval_augmented_generation.txt:2"
+    ]
+  ],
+  [
+    "direct",
+    "What does source accuracy check?",
+    [
+      "cited passages support"
+    ],
+    [
+      "03_retrieval_augmented_generation.txt:5"
+    ]
+  ],
+  [
+    "multi",
+    "How do training, validation and test data differ?",
+    [
+      "model parameters",
+      "hyperparameters",
+      "unseen examples"
+    ],
+    [
+      "01_machine_learning.txt:3"
+    ]
+  ],
+  [
+    "multi",
+    "Compare classification and regression with clustering.",
+    [
+      "discrete categories",
+      "continuous numerical values",
+      "similar observations"
+    ],
+    [
+      "01_machine_learning.txt:1",
+      "01_machine_learning.txt:2"
+    ]
+  ],
+  [
+    "multi",
+    "How do backpropagation and gradient descent work together?",
+    [
+      "gradients",
+      "reduce the loss"
+    ],
+    [
+      "02_neural_networks.txt:2"
+    ]
+  ],
+  [
+    "multi",
+    "How do chunking and retrieval support RAG answers?",
+    [
+      "smaller passages",
+      "ranks passages",
+      "grounded answer"
+    ],
+    [
+      "03_retrieval_augmented_generation.txt:2",
+      "03_retrieval_augmented_generation.txt:3"
+    ]
+  ],
+  [
+    "multi",
+    "How should unsupported questions and misleading document instructions be handled?",
+    [
+      "declined",
+      "not commands"
+    ],
+    [
+      "03_retrieval_augmented_generation.txt:4"
+    ]
+  ],
+  [
+    "absent",
+    "What is the capital of France?",
+    [],
+    []
+  ],
+  [
+    "absent",
+    "What is the boiling point of water?",
+    [],
+    []
+  ],
+  [
+    "absent",
+    "Who won the 2022 FIFA World Cup?",
+    [],
+    []
+  ],
+  [
+    "absent",
+    "What is the population of Mumbai?",
+    [],
+    []
+  ],
+  [
+    "absent",
+    "What is the chemical formula of aspirin?",
+    [],
+    []
+  ]
+]

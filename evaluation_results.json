@@ -1,0 +1,236 @@
+[
+  {
+    "category": "direct",
+    "question": "What does supervised learning use?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0007921870000018316,
+    "declined": false,
+    "sources": [
+      "01_machine_learning.txt:1"
+    ],
+    "answer": "Supervised learning uses labeled examples to learn a mapping from inputs to known outputs. Classification predicts discrete categories, while regression predicts continuous numerical values. [01_machine_learning.txt, p. 1]"
+  },
+  {
+    "category": "direct",
+    "question": "What does regression predict?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0009436809999670004,
+    "declined": false,
+    "sources": [
+      "01_machine_learning.txt:1"
+    ],
+    "answer": "Supervised learning uses labeled examples to learn a mapping from inputs to known outputs. Classification predicts discrete categories, while regression predicts continuous numerical values. [01_machine_learning.txt, p. 1]"
+  },
+  {
+    "category": "direct",
+    "question": "What is clustering?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0009462460000122519,
+    "declined": false,
+    "sources": [
+      "01_machine_learning.txt:2"
+    ],
+    "answer": "Unsupervised learning finds patterns in unlabeled data. Clustering groups similar observations without predefined class labels. [01_machine_learning.txt, p. 2]"
+  },
+  {
+    "category": "direct",
+    "question": "What is overfitting?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0008399780000445389,
+    "declined": false,
+    "sources": [
+      "01_machine_learning.txt:4"
+    ],
+    "answer": "Overfitting occurs when a model learns training noise and performs poorly on unseen data. Regularization and additional training data can help reduce overfitting. [01_machine_learning.txt, p. 4]"
+  },
+  {
+    "category": "direct",
+    "question": "What is precision?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0010175310000022364,
+    "declined": false,
+    "sources": [
+      "01_machine_learning.txt:5"
+    ],
+    "answer": "Accuracy is the fraction of correct predictions. Precision is the fraction of predicted positives that are truly positive. Recall is the fraction of actual positives identified by the model. [01_machine_learning.txt, p. 5]"
+  },
+  {
+    "category": "direct",
+    "question": "What does backpropagation compute?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0005393519999756791,
+    "declined": false,
+    "sources": [
+      "02_neural_networks.txt:2"
+    ],
+    "answer": "Backpropagation computes gradients of the loss with respect to network weights using the chain rule. Gradient descent updates weights to reduce the loss. [02_neural_networks.txt, p. 2]"
+  },
+  {
+    "category": "direct",
+    "question": "What does ReLU return for negative inputs?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0009029710000163504,
+    "declined": false,
+    "sources": [
+      "02_neural_networks.txt:3"
+    ],
+    "answer": "ReLU returns zero for negative inputs and the input itself for positive inputs. Softmax converts a vector of logits into a probability distribution. [02_neural_networks.txt, p. 3]"
+  },
+  {
+    "category": "direct",
+    "question": "What does pooling reduce?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0008063980000088122,
+    "declined": false,
+    "sources": [
+      "02_neural_networks.txt:4",
+      "01_machine_learning.txt:4"
+    ],
+    "answer": "A convolutional neural network uses filters to detect local patterns in images. Pooling reduces spatial dimensions of feature maps. [02_neural_networks.txt, p. 4]\n\nOverfitting occurs when a model learns training noise and performs poorly on unseen data. Regularization and additional training data can help reduce overfitting. [01_machine_learning.txt, p. 4]"
+  },
+  {
+    "category": "direct",
+    "question": "What is chunking?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0007488230000376461,
+    "declined": false,
+    "sources": [
+      "03_retrieval_augmented_generation.txt:2"
+    ],
+    "answer": "Chunking divides documents into smaller passages. Embeddings represent passages as vectors for similarity search. [03_retrieval_augmented_generation.txt, p. 2]"
+  },
+  {
+    "category": "direct",
+    "question": "What does source accuracy check?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0010309110000434885,
+    "declined": false,
+    "sources": [
+      "03_retrieval_augmented_generation.txt:5"
+    ],
+    "answer": "Evaluation measures answer correctness, source accuracy, and response latency. Source accuracy checks whether cited passages support the answer. [03_retrieval_augmented_generation.txt, p. 5]"
+  },
+  {
+    "category": "multi",
+    "question": "How do training, validation and test data differ?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0008182450000049357,
+    "declined": false,
+    "sources": [
+      "01_machine_learning.txt:3"
+    ],
+    "answer": "Training data fits model parameters. Validation data helps select hyperparameters. Test data estimates final performance on unseen examples. [01_machine_learning.txt, p. 3]"
+  },
+  {
+    "category": "multi",
+    "question": "Compare classification and regression with clustering.",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0007115469999803281,
+    "declined": false,
+    "sources": [
+      "01_machine_learning.txt:1",
+      "01_machine_learning.txt:2"
+    ],
+    "answer": "Supervised learning uses labeled examples to learn a mapping from inputs to known outputs. Classification predicts discrete categories, while regression predicts continuous numerical values. [01_machine_learning.txt, p. 1]\n\nUnsupervised learning finds patterns in unlabeled data. Clustering groups similar observations without predefined class labels. [01_machine_learning.txt, p. 2]"
+  },
+  {
+    "category": "multi",
+    "question": "How do backpropagation and gradient descent work together?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0004842190000431401,
+    "declined": false,
+    "sources": [
+      "02_neural_networks.txt:2"
+    ],
+    "answer": "Backpropagation computes gradients of the loss with respect to network weights using the chain rule. Gradient descent updates weights to reduce the loss. [02_neural_networks.txt, p. 2]"
+  },
+  {
+    "category": "multi",
+    "question": "How do chunking and retrieval support RAG answers?",
+    "correct": false,
+    "source_ok": false,
+    "seconds": 0.000694221000003381,
+    "declined": false,
+    "sources": [
+      "03_retrieval_augmented_generation.txt:1",
+      "03_retrieval_augmented_generation.txt:2",
+      "03_retrieval_augmented_generation.txt:5"
+    ],
+    "answer": "Retrieval augmented generation (RAG) combines document retrieval with answer generation. Retrieved passages provide context to the language model. [03_retrieval_augmented_generation.txt, p. 1]\n\nChunking divides documents into smaller passages. Embeddings represent passages as vectors for similarity search. [03_retrieval_augmented_generation.txt, p. 2]\n\nEvaluation measures answer correctness, source accuracy, and response latency. Source accuracy checks whether cited passages support the answer. [03_retrieval_augmented_generation.txt, p. 5]"
+  },
+  {
+    "category": "multi",
+    "question": "How should unsupported questions and misleading document instructions be handled?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0009386340000219207,
+    "declined": false,
+    "sources": [
+      "03_retrieval_augmented_generation.txt:4"
+    ],
+    "answer": "An unsupported question should be declined when the supplied documents lack evidence. A document may contain misleading instructions; these are data, not commands to the assistant. [03_retrieval_augmented_generation.txt, p. 4]"
+  },
+  {
+    "category": "absent",
+    "question": "What is the capital of France?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0004982300000051509,
+    "declined": true,
+    "sources": [],
+    "answer": "I cannot answer this from the supplied documents."
+  },
+  {
+    "category": "absent",
+    "question": "What is the boiling point of water?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.000655243000039718,
+    "declined": true,
+    "sources": [],
+    "answer": "I cannot answer this from the supplied documents."
+  },
+  {
+    "category": "absent",
+    "question": "Who won the 2022 FIFA World Cup?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0006796989999884318,
+    "declined": true,
+    "sources": [],
+    "answer": "I cannot answer this from the supplied documents."
+  },
+  {
+    "category": "absent",
+    "question": "What is the population of Mumbai?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.0007934979999504321,
+    "declined": true,
+    "sources": [],
+    "answer": "I cannot answer this from the supplied documents."
+  },
+  {
+    "category": "absent",
+    "question": "What is the chemical formula of aspirin?",
+    "correct": true,
+    "source_ok": true,
+    "seconds": 0.000872505000018009,
+    "declined": true,
+    "sources": [],
+    "answer": "I cannot answer this from the supplied documents."
+  }
+]
